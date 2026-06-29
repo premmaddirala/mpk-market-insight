@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MPK Market Insights</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header><h1>MPK Market Insights</h1><p>TradingView chart + rule-based signal dashboard</p></header>
+<main>
+<section class="cards" id="cards"></section>
+<section class="panel">
+<h2>Live Chart</h2>
+<div class="toolbar">
+<button onclick="loadChart('NSE:NIFTY')">NIFTY</button>
+<button onclick="loadChart('NSE:BANKNIFTY')">BANKNIFTY</button>
+<button onclick="loadChart('BSE:SENSEX')">SENSEX</button>
+<button onclick="loadChart('NSE:FINNIFTY')">FINNIFTY</button>
+<button onclick="loadChart('NSE:MIDCPNIFTY')">MIDCPNIFTY</button>
+</div>
+<div id="tv_chart_container"></div>
+</section>
+<section class="panel warning">
+<h2>Important</h2>
+<p>This website gives educational rule-based signals only. It is not guaranteed prediction. Always confirm on chart before trading and use stop loss.</p>
+</section>
+</main>
+<script src="https://s3.tradingview.com/tv.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
