@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* { box-sizing: border-box; }
+body { margin: 0; background: #050816; color: #e5e7eb; }
+.card { border: 1px solid #263244; background: linear-gradient(180deg,#111827,#0b1220); border-radius: 16px; }

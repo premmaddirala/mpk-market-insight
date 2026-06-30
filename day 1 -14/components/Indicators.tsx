@@ -1,0 +1,2 @@
+const items = ['EMA', 'RSI', 'MACD', 'Supertrend', 'VWAP', 'Volume', 'ATR'];
+export default function Indicators() { return <section className="card p-4"><h2 className="mb-3 font-semibold">Indicators</h2><div className="flex flex-wrap gap-2">{items.map((item) => <span key={item} className="rounded-full border border-borderSoft bg-white/5 px-3 py-2 text-sm text-slate-300">{item}</span>)}</div></section>; }
